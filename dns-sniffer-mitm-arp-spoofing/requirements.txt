@@ -1,1 +1,3 @@
-mac-vendor-lookup==0.1.12
+mac-vendor-lookup==0.1.15
+colorama==0.4.6
+scapy==2.8.0
